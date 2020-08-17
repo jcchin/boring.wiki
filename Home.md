@@ -5,4 +5,4 @@
 
 [Install Guide](https://github.com/jcchin/boring/wiki/Install/)
 
-
+[External Links/Resources](https://github.com/jcchin/boring/wiki/External-Resources)
