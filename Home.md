@@ -3,3 +3,6 @@
 
 (If nothing happens, it's working correctly)
 
+[Install Guide](https://github.com/jcchin/boring/wiki/Install/)
+
+
