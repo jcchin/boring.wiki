@@ -2,6 +2,6 @@
 
 ### Run setup in developer mode
 
-from the terminal type:
+from the terminal navigate to the top folder (containing `setup.py`) and type:
 
 `pip install -e .`
