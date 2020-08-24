@@ -4,3 +4,7 @@ from the terminal type:
 to view the N^2 Diagram showing the variable connections
 
 check out the [OpenMDAO Docs](http://openmdao.org/twodocs/versions/latest/)
+
+check out the quadrotor [flight visualization](https://jcchin.github.io/aviary_quad_viz/)
+
+check out the aviary [data visualization](https://evtol.herokuapp.com/)
