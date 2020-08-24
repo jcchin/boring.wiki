@@ -1,6 +1,25 @@
 [^Navigate back to wiki home](https://github.com/jcchin/boring/wiki/Home/)
 
-### Run setup in developer mode
+There are 3 different ways to install, listed from easiest, to still easy.
+
+### Run from Google CoLab
+(If you don't want to install anything, and want to run everything from the cloud)
+
+
+### Pip installing from github
+(If you want to use the code but not modify any of the source)
+
+from the terminal:
+
+`pip install git+https://github.com/jcchin/boring.git`
+
+
+### Clone and setting up in Developer Mode
+(If you want to actively modify/develop from the source code)
+
+from the terminal navigate to a path to save the source code
+
+`git clone https://github.com/jcchin/boring.git`
 
 from the terminal navigate to the top folder (containing `setup.py`) and type:
 
