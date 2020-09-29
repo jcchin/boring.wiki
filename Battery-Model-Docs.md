@@ -1,3 +1,5 @@
+[^Navigate back to wiki home](https://github.com/jcchin/boring/wiki/Home/)
+
 ## Battery Docs  
 
 The battery model has the following folders:
