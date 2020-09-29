@@ -9,4 +9,6 @@
 
 [Battery Model Docs](https://github.com/jcchin/boring/wiki/Battery-Model-Docs)
 
+[Battery Test Docs](https://github.com/jcchin/boring/wiki/Battery-Test-Docs)
+
 [Misc](https://github.com/jcchin/boring/wiki/Misc)
