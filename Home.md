@@ -5,9 +5,9 @@
 
 [Install Guide](https://github.com/jcchin/boring/wiki/Install/)
 
-[External Links/Resources](https://github.com/jcchin/boring/wiki/External-Resources)
-
 [Battery Model Docs](https://github.com/jcchin/boring/wiki/Battery-Model-Docs)
+
+[External Links/Resources](https://github.com/jcchin/boring/wiki/External-Resources)
 
 [Battery Test Requirements](https://github.com/jcchin/boring/wiki/Battery-Test-Requirements)
 
