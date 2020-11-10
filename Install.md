@@ -2,7 +2,7 @@
 
 There are 3 different ways to install, listed from easiest, to still easy.
 
-### Option 1) Run from Google CoLab
+### Option 1) Run from [Google CoLab](https://colab.research.google.com/drive/1TijrY7h0BcMDpXKjnBArhkA4yPPaAGip?usp=sharing)
 (If you don't want to install anything, and want to run everything from the cloud)
 
 
