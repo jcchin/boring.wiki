@@ -3,48 +3,48 @@
 
 (If nothing happens, it's working correctly)
 
-[Install Guide](https://github.com/jcchin/boring/wiki/Install/)
+[🛠️  Install Guide](https://github.com/jcchin/boring/wiki/Install/)
 
-[Battery Model Docs](https://github.com/jcchin/boring/wiki/Battery-Model-Docs)
+[📚  Battery Model Docs](https://github.com/jcchin/boring/wiki/Battery-Model-Docs)
 
-[External Links/Resources](https://github.com/jcchin/boring/wiki/External-Resources)
+[🔗  External Links/Resources](https://github.com/jcchin/boring/wiki/External-Resources)
 
-[Battery Test Requirements](https://github.com/jcchin/boring/wiki/Battery-Test-Requirements)
+[🔥  Battery Test Requirements](https://github.com/jcchin/boring/wiki/Battery-Test-Requirements)
 
-[Misc](https://github.com/jcchin/boring/wiki/Misc)
+[🖇️  Misc](https://github.com/jcchin/boring/wiki/Misc)
 
 # File Structure
 
-### input
+### :file_folder: input
 Contains top level input values that override default values (to avoid assumptions scattered throughout the codebase)
 
 ***
 
-### output
+### :file_folder: output
 CSV files created as output after model execution
 
 ***
 
-### scad
+### :file_folder: scad
 Contains OpenSCAD files used to generate simplified solid models of each component
 
 ***
 
-## src
+## :file_folder: src
 The source folder contains all of the engineering code, split into the following subfolders
 
 ***
-### model
+### :file_folder: model
 Contains all of the models for transient battery performance
 
 ***
-### sizing
+### :file_folder: sizing
 Contains all of the calculations used for sizing the various battery pack components
 
-* geometry - Calculates heat pipe geometry
-* mass - Used to calculate heat pipe weight
-* material properties - Contains all PCM and Cp calculations
-* thermal resistance - Contains all resistance calculations
+* 📁  geometry - Calculates heat pipe geometry
+* 📁  mass - Used to calculate heat pipe weight
+* 📁  material properties - Contains all PCM and Cp calculations
+* 📁  thermal resistance - Contains all resistance calculations
 
   * `heatpipe_transient`: Defines the transient run conditions/parameters
   * `heatpipe_run`: Defines the top-level ordinary differential equation (ODE) class. (defines the physics of the problem)
@@ -59,17 +59,17 @@ Contains all of the calculations used for sizing the various battery pack compon
 ***
 
 
-### test
+### :file_folder: test
 Contains all of the test scripts for the engineering code, auto-run by Travis-CI after commits are merged
 
 ***
 
-### util
+### :file_folder: util
 The utilities folder contains global helper functions
 
 ***
 
-### XDSM
+### :file_folder: XDSM
 Contains all of the eXtended Design Structure Matrix [(XDSM)](https://mdolab.engin.umich.edu/wiki/xdsm-overview.html) diagrams used to visualize and perform automated code checks to ensure proper inputs/outputs of each subsystem
 
 ***
