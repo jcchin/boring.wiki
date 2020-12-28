@@ -1,9 +1,9 @@
 ## Navigation Sidebar
 [**Return to Wiki Home :rewind:**](./home)
 
-* [🛠️  Installation](./Installation)
-* [📖  Battery Model Docs] (./Battery-Model-Docs)
-* [🔥 Battery Test Requirements] (./Battery-Test-Requirements)
+* [🛠️  Installation](./Install)
+* [📖  Battery Model Docs](./Battery-Model-Docs)
+* [🔥 Battery Test Requirements](./Battery-Test-Requirements)
 * [🔗 External Resources](./External-Resources)
 * [🖇️ Misc](./misc)
 
