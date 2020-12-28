@@ -1,4 +1,4 @@
-## Navigation Sidebar
+## Wiki Page Navigation
 [**Return to Wiki Home :rewind:**](./home)
 
 * [🛠️  Installation](./Install)
