@@ -15,6 +15,16 @@
 
 # File Structure
 
+### input
+Contains top level input values that override default values (to avoid assumptions scattered throughout the codebase)
+
+***
+
+### output
+CSV files created as output after model execution
+
+***
+
 ### scad
 Contains OpenSCAD files used to generate simplified solid models of each component
 
@@ -23,20 +33,28 @@ Contains OpenSCAD files used to generate simplified solid models of each compone
 ## src
 The source folder contains all of the engineering code, split into the following subfolders
 
+***
 ### model
 Contains all of the models for transient battery performance
 
+***
 ### sizing
 Contains all of the calculations used for sizing the various battery pack components
 
-* Geometry
-* Mass
-* Material Properties
-* Thermal Properties
+* geometry - Calculates heat pipe geometry
+* mass - Used to calculate heat pipe weight
+* material properties - Contains all PCM and Cp calculations
+* thermal resistance - Contains all resistance calculations
 
-  * pack_design: top level group for the sizing folder
-  * structure: calculates the temperature rise between cells with heat flux across the insulation thickness
-  * thermal_network: constructs the equivalent thermal resistance network for a conventional heat pipe
+  * `heatpipe_transient`: Defines the transient run conditions/parameters
+  * `heatpipe_run`: Defines the top-level ordinary differential equation (ODE) class. (defines the physics of the problem)
+  * `thermal_network`: constructs the equivalent thermal resistance network for a conventional heat pipe
+
+  * `pcm_transient`: A copy of `heatpipe_transient` with the addition of phase change material (PCM)
+  * `pcm_run`: A copy of `heatpipe_run` with the addition of phase change material (PCM)
+
+  * `pack_design`: top level group for the sizing folder
+  * `structure`: calculates the temperature rise between cells with heat flux across the insulation thickness
 
 ***
 
