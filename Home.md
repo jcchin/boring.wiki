@@ -20,6 +20,11 @@ Contains top level input values that override default values (to avoid assumptio
 
 ***
 
+### :file_folder: metamodel
+Contains a surrogate model for a solid unibody battery COMSOL design sweeps as a baseline performance comparison
+
+***
+
 ### :file_folder: output
 CSV files created as output after model execution
 
