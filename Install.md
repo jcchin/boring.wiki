@@ -1,5 +1,7 @@
 [^Navigate back to wiki home](https://github.com/jcchin/boring/wiki/Home/)
 
+# Installing BORING
+
 There are 3 different ways to install, listed from easiest, to still easy.
 
 ### Option 1) Run from [Google CoLab](https://colab.research.google.com/drive/1TijrY7h0BcMDpXKjnBArhkA4yPPaAGip?usp=sharing)
@@ -24,3 +26,20 @@ from the terminal navigate to a path to save the source code
 from the terminal navigate to the top folder (containing `setup.py`) and type:
 
 `pip install -e .`
+
+
+# Installing [FENICS](https://fenicsproject.org/download/)
+
+### Option 1) Run from [Google CoLab](https://colab.research.google.com/drive/18T0srk_r6NKiiH8WQb4DtxiaiQiYXmvA?usp=sharing)
+(If you don't want to install anything, and want to run everything from the cloud)
+
+### Option 2 (Mac OS): Install with Anaconda
+`conda create -n fenicsproject -c conda-forge fenics`
+
+`source activate fenicsproject`
+
+`conda install mshr`
+
+`conda install matplotlib`
+
+### Option 3 (All Others): [https://fenicsproject.org/download/](https://fenicsproject.org/download/)
