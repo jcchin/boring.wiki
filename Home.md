@@ -15,6 +15,11 @@
 
 # File Structure
 
+###  :file_folder: fenics
+Contains code for high-fidelity FEM for simulating the baseline solid block battery configuration
+
+***
+
 ### :file_folder: input
 Contains top level input values that override default values (to avoid assumptions scattered throughout the codebase)
 
