@@ -34,9 +34,11 @@ from the terminal navigate to the top folder (containing `setup.py`) and type:
 (If you don't want to install anything, and want to run everything from the cloud)
 
 ### Option 2 (Mac OS): Install with Anaconda
-`conda create -n fenicsproject -c conda-forge fenics`
+`conda create -n fenicsproject`  # create a conda environment
 
-`source activate fenicsproject`
+`source activate fenicsproject`  # activate the environment
+
+`conda install -c conda-forge fenics` # install packages
 
 `conda install mshr`
 
