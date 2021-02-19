@@ -36,11 +36,11 @@ from the terminal navigate to the top folder (containing `setup.py`) and type:
 ### Option 2 (Mac OS): Install with Anaconda
 `conda create -n fenicsproject`  # create a conda environment
 
-`source activate fenicsproject`  # activate the environment
+`conda activate fenicsproject`  # activate the environment
 
 `conda install -c conda-forge fenics` # install packages
 
-`conda install mshr`
+`cconda install -c conda-forge mshr`
 
 `conda install matplotlib`
 
