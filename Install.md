@@ -44,4 +44,12 @@ from the terminal navigate to the top folder (containing `setup.py`) and type:
 
 `conda install matplotlib`
 
+if fenics/mshr/dolphin has an import or image error, a different version of fenics/mshr may be needed
+
+run `conda search mshr -c conda-forge`
+then try working back from the latest build
+
+as an example, the following version was required to be compatible with my environment
+`conda install -c conda-forge mshr=2019.1.0=py37h6914226_4`
+
 ### Option 3 (All Others): [https://fenicsproject.org/download/](https://fenicsproject.org/download/)
