@@ -40,7 +40,7 @@ from the terminal navigate to the top folder (containing `setup.py`) and type:
 
 `conda install -c conda-forge fenics` # install packages
 
-`cconda install -c conda-forge mshr`
+`conda install -c conda-forge mshr`
 
 `conda install matplotlib`
 
