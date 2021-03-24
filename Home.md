@@ -11,7 +11,7 @@
 
 [🔥  Battery Test Requirements](./Battery-Test-Requirements)
 
-[🖇️  Misc](../Misc)
+[🖇️  Misc](./Misc)
 
 # File Structure
 
