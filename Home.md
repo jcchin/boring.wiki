@@ -3,15 +3,15 @@
 
 (If nothing happens, it's working correctly)
 
-[🛠️  Install Guide](https://github.com/jcchin/boring/wiki/Install/)
+[🛠️  Install Guide](../Install)
 
-[📚  Battery Model Docs](https://github.com/jcchin/boring/wiki/Battery-Model-Docs)
+[📚  Battery Model Docs](../Battery-Model-Docs)
 
-[🔗  External Links/Resources](https://github.com/jcchin/boring/wiki/External-Resources)
+[🔗  External Links/Resources](../External-Resources)
 
-[🔥  Battery Test Requirements](https://github.com/jcchin/boring/wiki/Battery-Test-Requirements)
+[🔥  Battery Test Requirements](../Battery-Test-Requirements)
 
-[🖇️  Misc](https://github.com/jcchin/boring/wiki/Misc)
+[🖇️  Misc](../Misc)
 
 # File Structure
 
