@@ -1,4 +1,4 @@
-[^Navigate back to wiki home](https://github.com/jcchin/boring/wiki/Home/)
+[^Navigate back to wiki home](./Home/)
 
 
 check out the [OpenMDAO Docs](http://openmdao.org/twodocs/versions/latest/)
