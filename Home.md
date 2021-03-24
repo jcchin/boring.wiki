@@ -3,13 +3,13 @@
 
 (If nothing happens, it's working correctly)
 
-[🛠️  Install Guide](../Install)
+[🛠️  Install Guide](./Install)
 
-[📚  Battery Model Docs](../Battery-Model-Docs)
+[📚  Battery Model Docs](./Battery-Model-Docs)
 
-[🔗  External Links/Resources](../External-Resources)
+[🔗  External Links/Resources](./External-Resources)
 
-[🔥  Battery Test Requirements](../Battery-Test-Requirements)
+[🔥  Battery Test Requirements](./Battery-Test-Requirements)
 
 [🖇️  Misc](../Misc)
 
