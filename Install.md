@@ -1,4 +1,4 @@
-[^Navigate back to wiki home](https://github.com/jcchin/boring/wiki/Home/)
+[^Navigate back to wiki home](./Home/)
 
 # Installing BORING
 
